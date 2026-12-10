@@ -1,5 +1,5 @@
 # Risk-assessment
-# EXPERIMENT 5
+# EXPERIMENT 4
 ASSET-ORIENTED RISK ASSESSMENT OF STORAGE ASSETS IN AWS
 # Aim
 To identify storage assets in AWS S3, identify possible vulnerabilities and threats, and assess their likelihood, impact, and risk level.
